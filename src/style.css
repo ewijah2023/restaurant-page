@@ -56,10 +56,11 @@ nav button:hover {
 }
 
 
+
 .card-container {
     display: grid;
-    grid-template-columns: repeat(3, 250px);
-    gap: 30px;
+    grid-template-columns: repeat(3, minmax(0, 280px));
+    gap: 20px;
     justify-content: center;
 }
 
@@ -86,8 +87,12 @@ nav button:hover {
     line-height: 1.5;
 }
 
+#content {
+    padding: 60px 30px;
+}
+
 .hero-statement {
-    min-width: 55rem;
+    width: 90%;
     max-width: 800px;
     margin: 80px auto 30px;
     padding: 60px 40px;
@@ -126,3 +131,63 @@ nav button:hover {
     background-color: #fffaf3;
     color: #6b4f3a;
 }
+
+@media (max-width: 900px) {
+    .card-container {
+        grid-template-columns: repeat(2, minmax(0, 280px));
+    }
+}
+
+@media (max-width: 600px) {
+    .card-container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .card {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        padding: 25px 15px;
+    }
+
+    .header h1 {
+        font-size: 2.2rem;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    nav button {
+        padding: 9px 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-statement {
+        width: 85%;
+        margin: 50px auto 20px;
+        padding: 35px 15px;
+    }
+
+    .hero-statement h2 {
+        font-size: 2rem;
+    }
+
+    .hero-statement p {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 600px) {
+    #content {
+        padding: 40px 15px;
+    }
+}
+
+
