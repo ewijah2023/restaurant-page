@@ -75,9 +75,10 @@ nav button:hover {
 }
 
 .card img {
-    width: 100%;
+    margin: 10px;
+    width: 200px;
     height: 220px;
-    display: block;
+    border-radius: 10px;
     object-fit: cover;
 }
 

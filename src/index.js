@@ -24,6 +24,21 @@ buttons.forEach(button => {
 
 function showHome() {
     content.innerHTML = `
+    <div class="card">
+            <img src="https://images.unsplash.com/photo-1718267050202-9b1b6bfb8545?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <h2>Green Tea</h2>
+            <p>Relaxing earthy drink</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1718267050202-9b1b6bfb8545?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <h2>Mocha Frappe</h2>
+            <p>Rich and creamy blended coffee drink</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1718267050202-9b1b6bfb8545?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <h2>Dark roast</h2>
+            <p>Bold flavor to energize your day</p>
+        </div>
     <div class="hero-statement">
             <h2>Slow down in today's 24 hour digital world. Your brain will thank you.</h2>
             <p>Freshly brewed coffee and a place to relax</p>
