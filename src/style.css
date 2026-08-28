@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@400;500;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f5efe6;
+    color: #3e3026;
+    font-family: 'Montserrat', sans-serif 
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 35px 20px;
+    background-color: #e8dccb;
+    border-bottom: 1px solid #d2c1aa;
+}
+
+.header h1 {
+    margin: 0 0 20px;
+    font-family: 'DM Serif Display', serif;
+    font-size: 3rem;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+nav button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    background-color: #6b4f3a;
+    color: #fffaf3;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+nav button:hover {
+    background-color: #4e392a;
+    transform: translateY(-2px);
+}
+
+.header button {
+    background-color: rgb(255, 189, 90);
+    border: none;
+    border-radius: 6px;
+}
+
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 250px);
+    gap: 30px;
+    justify-content: center;
+}
+
+.card {
+    margin: 6px;
+    overflow: hidden;
+    background-color: #fffaf3;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(62, 48, 38, 0.12);
+    text-align: center;
+    transition: 0.2s ease;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    display: block;
+    object-fit: cover;
+}
+
+.card p {
+    margin: 0 20px 25px;
+    color: #725f4e;
+    line-height: 1.5;
+}
+
+.hero-statement {
+    min-width: 55rem;
+    max-width: 800px;
+    margin: 80px auto 30px;
+    padding: 60px 40px;
+    text-align: center;
+    background-color: #6b4f3a;
+    color: #fffaf3;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(62, 48, 38, 0.15);
+}
+
+.hero-statement h2 {
+    margin: 0 0 15px;
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.5rem;
+}
+
+.hero-statement p {
+    max-width: 600px;
+    margin: 0 auto 25px;
+    line-height: 1.7;
+    color: #f5e9da;
+}
+
+.hero-statement button {
+    padding: 12px 28px;
+    border: 2px solid #fffaf3;
+    border-radius: 25px;
+    background: transparent;
+    color: #fffaf3;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.hero-statement button:hover {
+    background-color: #fffaf3;
+    color: #6b4f3a;
+}
