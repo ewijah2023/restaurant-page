@@ -1,8 +1,13 @@
 import "./style.css";
+import greenTea from "./images/greenTea.jpg";
+import darkRoast from "./images/black.jpg";
+import frappe from "./images/frappe.jpg";
+
 console.log("hello")
 
 const content = document.querySelector("#content");
 const buttons =  document.querySelectorAll("nav button");
+
 
 buttons.forEach(button => {
     button.addEventListener("click", () => {
@@ -25,17 +30,17 @@ buttons.forEach(button => {
 function showHome() {
     content.innerHTML = `
     <div class="card">
-            <img src="https://images.unsplash.com/photo-1718267050202-9b1b6bfb8545?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <img src="${greenTea}">
             <h2>Green Tea</h2>
             <p>Relaxing earthy drink</p>
         </div>
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1718267050202-9b1b6bfb8545?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <img src="${frappe}">
             <h2>Mocha Frappe</h2>
             <p>Rich and creamy blended coffee drink</p>
         </div>
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1718267050202-9b1b6bfb8545?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <img src="${darkRoast}">
             <h2>Dark roast</h2>
             <p>Bold flavor to energize your day</p>
         </div>
